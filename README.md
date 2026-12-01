@@ -20,4 +20,3 @@ Double-click `index.html`, or in VS Code use the Live Server extension.
 3. Go to **Settings > Pages**. Under **Branch**, choose `main` and `/ (root)`, then **Save**.
 4. After 1 to 2 minutes your site is live at `https://YOUR-USERNAME.github.io/portfolio/`.
 5. To update later, open a file on GitHub, click the pencil icon, edit, and commit.
-
