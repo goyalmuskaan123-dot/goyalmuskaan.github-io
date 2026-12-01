@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Muskaan Goyal | MBA Digital Marketing Portfolio">
+  <title>Muskaan Goyal | Professional Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="nav">
+  <div class="bar">
+    <a class="brand" href="#home">MG.</a>
+
+    <nav id="menu">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <button class="btn small" id="theme" type="button">Dark mode</button>
+    <button class="btn small" id="burger" type="button" aria-label="Toggle menu" aria-expanded="false">☰</button>
+  </div>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="wrap">
+
+    <p class="date">MBA DIGITAL MARKETING | LPU</p>
+
+    <div style="display:flex;align-items:center;gap:28px;flex-wrap:wrap;margin:30px 0">
+
+      <!-- Replace this placeholder with your photo later -->
+      <div style="width:150px;height:180px;border:2px dashed var(--accent);border-radius:18px;background:var(--soft);display:grid;place-items:center;flex-shrink:0">
+        <span style="font-size:3rem;font-weight:700;color:var(--accent)">MG</span>
+      </div>
+
+      <div style="flex:1;min-width:220px">
+        <p class="muted">Hello, I'm</p>
+        <h1>Muskaan Goyal</h1>
+        <p class="lead">Aspiring Digital Marketing Professional</p>
+        <p class="muted">
+          Exploring the intersection of digital marketing, business strategy,
+          creativity and brand development.
+        </p>
+      </div>
+    </div>
+
+    <div class="row">
+      <a href="#projects" class="btn primary">Explore My Work ↗️</a>
+      <a href="#contact" class="btn">Let's Connect</a>
+    </div>
+
+    <p class="muted">India | MBA Student | Digital Marketing</p>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="wrap">
+    <p class="date">01 / ABOUT ME</p>
+    <h2>About Me</h2>
+
+    <p class="lead">
+      Building a strong foundation in marketing, business and digital innovation.
+    </p>
+
+    <p>
+      I am pursuing an MBA with a specialisation in Digital Marketing
+      at Lovely Professional University. My academic journey is helping
+      me develop an understanding of marketing strategy, consumer behaviour,
+      brand communication and business management.
+    </p>
+
+    <p>
+      I enjoy exploring new ideas, working on practical assignments,
+      understanding business challenges and developing skills that
+      connect classroom learning with real-world applications.
+    </p>
+
+    <div class="cols">
+      <div>
+        <h3>Education</h3>
+        <p><strong>MBA – Digital Marketing</strong></p>
+        <p class="muted">Lovely Professional University</p>
+      </div>
+
+      <div>
+        <h3>Areas of Interest</h3>
+        <p>Digital Marketing</p>
+        <p>Social Media Marketing</p>
+        <p>Brand Development</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+  <div class="wrap">
+    <p class="date">02 / EXPERIENCE</p>
+    <h2>Practical Exposure</h2>
+
+    <div class="item">
+      <p class="date">FIELD STUDY | OPERATIONS</p>
+      <h3>Garg Bricks and Blocks</h3>
+      <p class="muted">Manufacturing Operations Study</p>
+      <p>
+        Conducted a factory visit to understand manufacturing processes,
+        customer order management, inventory recording, quality inspection
+        and payment practices.
+      </p>
+    </div>
+
+    <div class="item">
+      <p class="date">ACADEMIC PROJECT | FINANCIAL ANALYSIS</p>
+      <h3>Dabur Limited</h3>
+      <p class="muted">Cost of Capital and WACC Analysis</p>
+      <p>
+        Worked on the cost of capital and Weighted Average Cost of Capital
+        component as part of a group-based financial analysis project,
+        involving annual report information and competitor comparison.
+      </p>
+    </div>
+
+    <div class="item">
+      <p class="date">ACADEMIC PROJECT | HUMAN RESOURCES</p>
+      <h3>Organisational Questionnaire</h3>
+      <p class="muted">Human Resource Management</p>
+      <p>
+        Participated in questionnaire development and organisational
+        research as part of an academic HRM assignment.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="wrap">
+    <p class="date">03 / SELECTED WORK</p>
+    <h2>Projects & Case Studies</h2>
+
+    <p class="muted">
+      Academic projects and practical assignments reflecting my
+      business understanding and analytical learning.
+    </p>
+
+    <div class="switch">
+      <button type="button" class="on" data-f="all">All</button>
+      <button type="button" data-f="marketing">Marketing</button>
+      <button type="button" data-f="business">Business</button>
+      <button type="button" data-f="research">Research</button>
+    </div>
+
+    <div class="cols">
+
+      <div data-g="business">
+        <div class="item">
+          <p class="date">FINANCIAL ANALYSIS</p>
+          <h3>Dabur Limited – WACC</h3>
+          <p>
+            Cost of capital analysis, financial research and
+            competitor comparison involving Marico and Emami.
+          </p>
+        </div>
+      </div>
+
+      <div data-g="business">
+        <div class="item">
+          <p class="date">OPERATIONS MANAGEMENT</p>
+          <h3>Garg Bricks and Blocks</h3>
+          <p>
+            Study of manufacturing operations, customer orders,
+            inventory management and quality control.
+          </p>
+        </div>
+      </div>
+
+      <div data-g="research">
+        <div class="item">
+          <p class="date">HUMAN RESOURCE MANAGEMENT</p>
+          <h3>Organisational Questionnaire</h3>
+          <p>
+            Questionnaire development and organisational study
+            for an academic HRM assignment.
+          </p>
+        </div>
+      </div>
+
+      <div data-g="research">
+        <div class="item">
+          <p class="date">BUSINESS RESEARCH</p>
+          <h3>Statistical Research Assignment</h3>
+          <p>
+            Academic work involving data analysis and interpretation
+            of research variables.
+          </p>
+        </div>
+      </div>
+
+      <div data-g="marketing">
+        <div class="item">
+          <p class="date">DIGITAL MARKETING</p>
+          <h3>Digital Marketing Learning</h3>
+          <p>
+            Developing practical knowledge of digital advertising,
+            social media platforms and online marketing tools.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="wrap">
+    <p class="date">04 / CAPABILITIES</p>
+    <h2>Skills & Competencies</h2>
+
+    <div class="cols">
+
+      <div>
+        <h3>Marketing Interests</h3>
+        <ul>
+          <li>Digital Marketing</li>
+          <li>Social Media Marketing</li>
+          <li>Brand Communication</li>
+          <li>Marketing Strategy</li>
+          <li>Digital Advertising – Learning</li>
+        </ul>
+      </div>
+
+      <div>
+        <h3>Business & Analytical</h3>
+        <ul>
+          <li>Business Research</li>
+          <li>Financial Analysis – Academic</li>
+          <li>Data Interpretation</li>
+          <li>Business Understanding</li>
+          <li>Operations Analysis</li>
+        </ul>
+      </div>
+
+      <div>
+        <h3>Professional Skills</h3>
+        <ul>
+          <li>Team Collaboration</li>
+          <li>Presentation</li>
+          <li>Communication</li>
+          <li>Problem Solving</li>
+          <li>Adaptability</li>
+        </ul>
+      </div>
+
+      <div>
+        <h3>Tools & Platforms</h3>
+        <ul>
+          <li>Google Ads – Learning</li>
+          <li>Microsoft Office</li>
+          <li>WPS Office</li>
+          <li>LinkedIn</li>
+          <li>Social Media Platforms</li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+  <div class="wrap">
+    <p class="date">05 / EDUCATION</p>
+    <h2>Academic Background</h2>
+
+    <div class="item">
+      <p class="date">POSTGRADUATE</p>
+      <h3>Master of Business Administration</h3>
+      <p>Specialisation: Digital Marketing</p>
+      <p class="muted">Lovely Professional University, Punjab</p>
+    </div>
+
+    <div class="item">
+      <p class="date">UNDERGRADUATE</p>
+      <h3>Bachelor's Degree</h3>
+      <p class="muted">Add your graduation course, college and passing year here.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CERTIFICATIONS -->
+<section id="certifications">
+  <div class="wrap">
+    <p class="date">06 / PROFESSIONAL DEVELOPMENT</p>
+    <h2>Certifications & Learning</h2>
+
+    <p>
+      This section is reserved for verified certifications,
+      professional training and industry learning.
+    </p>
+
+    <div class="item">
+      <h3>Professional Certifications</h3>
+      <p class="muted">
+        Add your certificate name, issuing organisation and completion date here.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="wrap">
+    <p class="date">07 / GET IN TOUCH</p>
+    <h2>Let's Connect</h2>
+
+    <p class="lead">
+      Interested in professional opportunities, collaboration
+      and meaningful conversations around marketing and business.
+    </p>
+
+    <p>Email: muskaangoyal174@gmail.com</p>
+
+    <div class="row">
+      <button class="btn primary" id="copy" type="button">Copy Email Address</button>
+
+      <a class="btn" href="mailto:muskaangoyal174@gmail.com">
+        Send an Email ↗️
+      </a>
+
+      <a class="btn" href="https://www.linkedin.com/" target="_blank" rel="noopener">
+        LinkedIn ↗️
+      </a>
+    </div>
+
+    <p class="muted" id="msg" aria-live="polite"></p>
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <p><strong>Muskaan Goyal</strong></p>
+    <p class="muted">MBA Digital Marketing | Aspiring Marketing Professional</p>
+    <p class="muted">© <span id="yr"></span> Muskaan Goyal. All rights reserved.</p>
+    <a href="#home" class="link">Back to top ↑</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
